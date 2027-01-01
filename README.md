@@ -12,3 +12,13 @@ This assignment presents basic data manipulation techniques using Python, Pandas
 
 ## License
 This work is released under the terms of the MIT License.
+
+### Assignment 2: Data Manipulation and Exploratory Data Analysis in Pandas
+
+This assignment explores more advanced data manipulation techniques using Pandas. We learn how to join and merge DataFrames, create calculated fields, select and filter data, and apply transformations. We also perform exploratory data analysis (EDA) to better understand datasets, identify patterns and summarize relevant information.
+
+**Completed notebooks:**
+- [Joining and Merging DataFrames](Assignment_2/2_02_Pandas__Joining_and_merging_dataframes_COMPLETED.ipynb)
+- [Calculated Fields, Indexing and Subsetting](Assignment_2/2_03_Calculated_Fields_Indexing_and_Subsetting.COMPLETED.ipynb)
+- [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
+- [Exploratory Data Analysis (EDA)](Assignment_2/2_05_Exploratory_Data_Analysis_%28EDA%29.ipynb)
