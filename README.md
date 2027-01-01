@@ -24,6 +24,14 @@ This assignment introduces statistical techniques for exploratory data analysis 
 
 **Completed notebook:** [Assignment 3 - Statistical Exploratory Data Analysis](Assignment_3/3_01_Statistical_Exploratory_Data_Analysis.ipynb)
 
+### Assignment 4: Linear and Logistic Regression
+
+This assignment introduces linear and logistic regression as methods for predictive modelling. We explore the differences between traditional statistical approaches and machine learning, learning how to train models, split data into training and testing sets, and evaluate their performance. We also understand how linear regression predicts numerical values, while logistic regression is used for classification problems.
+
+**Completed notebooks:**
+- [Linear Regression - Statistics vs. Machine Learning](Assignment_4/4_01_Linear_Regression_Statistics_vs_Machine_Learning.ipynb)
+- [Logistic Regression](Assignment_4/4_02_Logistic_Regression.ipynb)
+
 ## License
 This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
