@@ -32,6 +32,12 @@ This assignment introduces linear and logistic regression as methods for predict
 - [Linear Regression - Statistics vs. Machine Learning](Assignment_4/4_01_Linear_Regression_Statistics_vs_Machine_Learning.ipynb)
 - [Logistic Regression](Assignment_4/4_02_Logistic_Regression.ipynb)
 
+### Assignment 5: Random Forest and Gradient Boosting
+
+This assignment introduces Random Forest and Gradient Boosting as machine learning techniques based on decision trees. We explore how combining multiple trees can improve predictive performance compared to a single decision tree. We also learn how to train, evaluate and compare these models, understanding their differences and effectiveness in making predictions.
+
+**Completed notebook:** [Assignment 5 - Random Forest and Gradient Boosting Decision Trees](Assignment_5/5_01_Random_Forest_and_Gradient_Boosting_Decision_Trees.ipynb)
+
 ## License
 This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
