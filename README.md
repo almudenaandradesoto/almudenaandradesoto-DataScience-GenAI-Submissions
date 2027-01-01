@@ -10,9 +10,6 @@ This assignment presents basic data manipulation techniques using Python, Pandas
 **Completed notebook:**
 [Assignment 1 - Data and Feature Engineering](./Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
 
-## License
-This work is released under the terms of the MIT License.
-
 ### Assignment 2: Data Manipulation and Exploratory Data Analysis in Pandas
 
 This assignment explores more advanced data manipulation techniques using Pandas. We learn how to join and merge DataFrames, create calculated fields, select and filter data, and apply transformations. We also perform exploratory data analysis (EDA) to better understand datasets, identify patterns and summarize relevant information.
@@ -20,5 +17,14 @@ This assignment explores more advanced data manipulation techniques using Pandas
 **Completed notebooks:**
 - [Joining and Merging DataFrames](Assignment_2/2_02_Pandas__Joining_and_merging_dataframes_COMPLETED.ipynb)
 - [Calculated Fields, Indexing and Subsetting](Assignment_2/2_03_Calculated_Fields_Indexing_and_Subsetting.COMPLETED.ipynb)
+
+### Assignment 3: Statistical Exploratory Data Analysis
+
+This assignment introduces statistical techniques for exploratory data analysis (EDA). We use descriptive statistics and data visualisations to understand the distribution of numerical and categorical variables, explore relationships between different variables, and identify patterns in the data. We also learn how to detect outliers and analyse missing values.
+
+**Completed notebook:** [Assignment 3 - Statistical Exploratory Data Analysis](Assignment_3/3_01_Statistical_Exploratory_Data_Analysis.ipynb)
+
+## License
+This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
 - [Exploratory Data Analysis (EDA)](Assignment_2/2_05_Exploratory_Data_Analysis_%28EDA%29.ipynb)
