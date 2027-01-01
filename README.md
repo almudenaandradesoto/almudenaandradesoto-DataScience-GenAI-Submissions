@@ -38,6 +38,16 @@ This assignment introduces Random Forest and Gradient Boosting as machine learni
 
 **Completed notebook:** [Assignment 5 - Random Forest and Gradient Boosting Decision Trees](Assignment_5/5_01_Random_Forest_and_Gradient_Boosting_Decision_Trees.ipynb)
 
+### Assignment 6: Introduction to Deep Learning with PyTorch
+
+This assignment introduces deep learning using PyTorch. We start by implementing logistic regression and progress towards building and training neural networks. We also explore the fundamental mathematical concepts behind deep learning, learn how models improve through training, and apply machine learning techniques in practice to evaluate their predictive performance.
+
+**Completed notebooks:**
+- [Logistic Regression in PyTorch](Assignment_6/6_01_Logistic_Regression_in_PyTorch.ipynb)
+- [Dense Neural Network with PyTorch](Assignment_6/6_02_Dense_Neural_Network_with_PyTorch_COMPLETED.ipynb)
+- [Machine Learning in Practice](Assignment_6/6_03_ML_in_practice.ipynb)
+- [Fundamental Mathematics for Deep Learning](Assignment_6/6_X_Fundamental_Mathematics_for_Deep_Learning.ipynb)
+
 ## License
 This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
