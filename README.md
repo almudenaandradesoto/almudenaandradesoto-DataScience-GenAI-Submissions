@@ -48,6 +48,14 @@ This assignment introduces deep learning using PyTorch. We start by implementing
 - [Machine Learning in Practice](Assignment_6/6_03_ML_in_practice.ipynb)
 - [Fundamental Mathematics for Deep Learning](Assignment_6/6_X_Fundamental_Mathematics_for_Deep_Learning.ipynb)
 
+### Assignment 7: Convolutional Neural Networks and Self-Attention
+
+This assignment explores more advanced deep learning techniques, focusing on Convolutional Neural Networks (CNNs) and self-attention. We learn how CNNs can identify patterns in images and perform image classification tasks. We also explore how self-attention helps models recognise relationships between different elements of the input, providing a foundation for understanding transformer models.
+
+**Completed notebooks:**
+- [Convolutional Neural Networks](Assignment_7/7_01_Convolutional_Neural_Networks.ipynb)
+- [Illustrated Self-Attention](Assignment_7/7_X_Illustrated_Self_Attention.ipynb)
+
 ## License
 This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
