@@ -56,6 +56,12 @@ This assignment explores more advanced deep learning techniques, focusing on Con
 - [Convolutional Neural Networks](Assignment_7/7_01_Convolutional_Neural_Networks.ipynb)
 - [Illustrated Self-Attention](Assignment_7/7_X_Illustrated_Self_Attention.ipynb)
 
+## Seminar Tasks
+
+This folder contains practical exercises completed during the seminars of the Data Science & Generative AI module. These tasks were designed to reinforce the concepts introduced in lectures, develop practical programming and data analysis skills, and help us better understand how different data science and machine learning techniques can be applied in practice.
+
+**Seminar notebooks:** [View Seminar Tasks](Seminar_Tasks/)
+
 ## License
 This work is released under the terms of the MIT License.
 - [Transforms and Concatenation](Assignment_2/2_04_Pandas%3A_Transforms_and_Concatenation_COMPLETED.ipynb)
